@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supercell Store</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#cbd5e1;
+    font-size:1.1rem;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.beneficios{
+    border-top:6px solid #22c55e;
+}
+
+.desvantagens{
+    border-top:6px solid #ef4444;
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:12px;
+    line-height:1.6;
+}
+
+.info{
+    margin-top:30px;
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.info h2{
+    color:#ffd700;
+    margin-bottom:15px;
+}
+
+.info p{
+    line-height:1.8;
+    color:#e2e8f0;
+}
+
+.button{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#ffd700;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.button:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SUPERCELL STORE</h1>
+    <p>Benefícios e desvantagens de utilizar a loja oficial da Supercell.</p>
+</header>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card beneficios">
+            <h2>✅ Benefícios</h2>
+            <ul>
+                <li>Presentes grátis.</li>
+                <li>Ofertas melhores que as encontradas dentro dos jogos.</li>
+                <li>Pontos da loja que podem ser trocados por recompensas.</li>
+                <li>Funciona para todos os jogos da Supercell.</li>
+            </ul>
+        </div>
+
+        <div class="card desvantagens">
+            <h2>❌ Desvantagens</h2>
+            <ul>
+                <li>Pode incentivar mais gastos com os jogos.</li>
+                <li>Jogadores que compram recursos podem evoluir mais rápido.</li>
+                <li>Nem todas as ofertas são necessárias para aproveitar o jogo.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="info">
+        <h2>Vale a pena?</h2>
+        <p>
+            A Supercell Store oferece recompensas extras, promoções e benefícios
+            exclusivos para jogadores. Para quem já realiza compras nos jogos da
+            Supercell, pode ser uma opção interessante para obter mais vantagens.
+        </p>
+
+        <a class="button" href="https://store.supercell.com" target="_blank">
+            Visitar a Supercell Store
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 - Página criada por fã da Supercell
+</footer>
+
+</body>
+</html>
+
